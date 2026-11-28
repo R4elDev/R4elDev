@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-labelledby="title"><title id="title">Fluxo conceitual: dados, contexto, inteligência e aplicação</title><defs>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a855f7"/><stop offset=".5" stop-color="#c026d3"/><stop offset="1" stop-color="#f43f5e"/></linearGradient>
+ <radialGradient id="purple"><stop stop-color="#7c3aed" stop-opacity=".28"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+ <radialGradient id="red"><stop stop-color="#e11d48" stop-opacity=".21"/><stop offset="1" stop-color="#e11d48" stop-opacity="0"/></radialGradient>
+</defs><style>
+ text{font-family:'Segoe UI',Arial,sans-serif;fill:#f4f1fa}
+ .mono{font-family:Consolas,'Courier New',monospace}
+ .muted{fill:#b6adc8}.purple{fill:#c4b5fd}.red{fill:#fb7185}
+ .pulse{animation:pulse 4s ease-in-out infinite}.pulse2{animation:pulse 4s ease-in-out 1.4s infinite}
+ .flow{stroke-dasharray:6 16;animation:flow 6s linear infinite}
+ .cursor{animation:blink 1.6s steps(2,end) infinite}
+ @keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+ @keyframes flow{to{stroke-dashoffset:-132}}
+ @keyframes blink{50%{opacity:0}}
+ @media(prefers-reduced-motion:reduce){.pulse,.pulse2,.flow,.cursor{animation:none}}
+</style><defs><clipPath id="bounds"><rect width="1200" height="150" rx="20"/></clipPath></defs><g clip-path="url(#bounds)"><rect x="1" y="1" width="1198" height="148" rx="20" fill="#100e18" stroke="#30243f"/><rect x="40" y="37" width="220" height="76" rx="12" fill="#191222" stroke="#503064"/><text x="150" y="68" text-anchor="middle" font-size="13" letter-spacing="1.5" class="mono purple">DADOS</text><text x="150" y="93" text-anchor="middle" font-size="14" class="muted">PDFs · fontes</text><path d="M270 75h60" stroke="#39243f" stroke-width="2"/><path class="flow" d="M270 75h60" stroke="url(#accent)" stroke-width="3"/><path d="M323 70l7 5-7 5" fill="none" stroke="#fb7185"/><rect x="340" y="37" width="220" height="76" rx="12" fill="#191222" stroke="#503064"/><text x="450" y="68" text-anchor="middle" font-size="13" letter-spacing="1.5" class="mono purple">CONTEXTO</text><text x="450" y="93" text-anchor="middle" font-size="14" class="muted">ETL · embeddings</text><path d="M570 75h60" stroke="#39243f" stroke-width="2"/><path class="flow" d="M570 75h60" stroke="url(#accent)" stroke-width="3"/><path d="M623 70l7 5-7 5" fill="none" stroke="#fb7185"/><rect x="640" y="37" width="220" height="76" rx="12" fill="#191222" stroke="#503064"/><text x="750" y="68" text-anchor="middle" font-size="13" letter-spacing="1.5" class="mono purple">INTELIGÊNCIA</text><text x="750" y="93" text-anchor="middle" font-size="14" class="muted">busca · modelos</text><path d="M870 75h60" stroke="#39243f" stroke-width="2"/><path class="flow" d="M870 75h60" stroke="url(#accent)" stroke-width="3"/><path d="M923 70l7 5-7 5" fill="none" stroke="#fb7185"/><rect x="940" y="37" width="220" height="76" rx="12" fill="#191222" stroke="#503064"/><text x="1050" y="68" text-anchor="middle" font-size="13" letter-spacing="1.5" class="mono purple">APLICAÇÃO</text><text x="1050" y="93" text-anchor="middle" font-size="14" class="muted">respostas · análise</text></g></svg>
