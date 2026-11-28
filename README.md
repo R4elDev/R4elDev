@@ -5,11 +5,11 @@
 </p>
 
 <p align="center">
-  <a href="#sobre">Sobre</a> &nbsp;·&nbsp;
-  <a href="#projetos">Projetos</a> &nbsp;·&nbsp;
-  <a href="#tecnologias">Tecnologias</a> &nbsp;·&nbsp;
-  <a href="#atividade">Atividade</a> &nbsp;·&nbsp;
-  <a href="#contato">Contato</a>
+  <a href="#user-content-sobre">Sobre</a> &nbsp;·&nbsp;
+  <a href="#user-content-projetos">Projetos</a> &nbsp;·&nbsp;
+  <a href="#user-content-tecnologias">Tecnologias</a> &nbsp;·&nbsp;
+  <a href="#user-content-atividade">Atividade</a> &nbsp;·&nbsp;
+  <a href="#user-content-contato">Contato</a>
 </p>
 
 <p align="center">
@@ -114,5 +114,5 @@ O projeto explora a recuperação de informações em uma base própria e a inte
 <p align="center">
   <a href="https://www.linkedin.com/in/israel-junior7235/">Conversar no LinkedIn ↗</a> &nbsp;·&nbsp;
   <a href="https://github.com/R4elDev?tab=repositories">Ver todos os projetos ↗</a> &nbsp;·&nbsp;
-  <a href="#top">Voltar ao topo ↑</a>
+  <a href="#user-content-top">Voltar ao topo ↑</a>
 </p>
