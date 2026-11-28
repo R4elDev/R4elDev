@@ -1,53 +1,57 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=9400D3&height=120&section=header"/>
-
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=9400D3&size=35&center=true&vCenter=true&width=1000&lines=HELLO,+MY+NAME+IS+ISRAEL+JUNIOR+;I'm+17+years+old;I+am+from+Barueri,+SP;I+study+systems+development+at+Senai;Be+Welcome!+:%29)](https://git.io/typing-svg)
-
-<div align="center">  
-  <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=R4elDev&show_icons=true&count_private=true&hide_border=true&title_color=00bfbf&icon_color=00bfbf&text_color=c9d1d9&bg_color=0d1117" alt="Israel Junior github stats" /> 
-  <img width="41%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=R4elDev&layout=compact&hide_border=true&title_color=00bfbf&text_color=00bfbf&bg_color=0d1117" />
-</div>
-
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=R4elDev&bg_color=000000&color=BA55D3&line=9400D3&point=8B008B&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=R4elDev&theme=dracula&row=2&no-bg=true&column=3&margin-w=15&margin-h=15" />
-</p>
-
-<div align="center">  
-<a href="https://www.instagram.com/raelzeera457/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%239400D3?style=for-the-badge&logo=instagram&logoColor=white"</a>
-<a href=https://www.linkedin.com/in/israel-junior-0a48742b0/" target="_blank"><img src="https://img.shields.io/badge/-Linkedin-%239400D3?style=for-the-badge&logo=linkedin&logoColor=white"</a>
-</div>
-
-
-
-
-
-### Main skills:
-![HTML](https://img.shields.io/badge/-HTML-0D1117?style=for-the-badge&logo=html5&labelColor=0D1117)&nbsp;
-![CSS](https://img.shields.io/badge/-CSS-0D1117?style=for-the-badge&logo=CSS3&logoColor=1572B6&labelColor=0D1117)&nbsp;
-![Python](https://img.shields.io/badge/-python-0D1117?style=for-the-badge&logo=python&logoColor=1572B6&labelColor=0D1117)&nbsp;
-![JavaScript](https://img.shields.io/badge/-JavaScript-0D1117?style=for-the-badge&logo=javascript&labelColor=0D1117&textColor=0D1117)&nbsp;
-
-### Tools:
-![Visual Studio](https://img.shields.io/badge/-Visual%20Studio-0D1117?style=for-the-badge&logo=visual-studio&logoColor=C8A2C8&labelColor=0D1117)&nbsp;
-![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-0D1117?style=for-the-badge&logo=visual-studio-code&logoColor=0D1117&labelColor=0D1117)&nbsp;
-![Git](https://img.shields.io/badge/-Git-0D1117?style=for-the-badge&logo=git&labelColor=0D1117)&nbsp;
-![GitHub](https://img.shields.io/badge/-GitHub-0D1117?style=for-the-badge&logo=github&labelColor=0D1117)&nbsp;
-![Windows](https://img.shields.io/badge/-Windows-0D1117?style=for-the-badge&logo=windows&labelColor=0D1117)&nbsp;
-![microsoft-office](https://img.shields.io/badge/-microsoft_office-0D1117?style=for-the-badge&logo=microsoft-office&labelColor=0D1117)&nbsp;
-
-### Other Knowledge:
-![C#](https://img.shields.io/badge/-cSharp-0D1117?style=for-the-badge&logo=csharp&logoColor=purple&labelColor=0D1117)&nbsp; 
-![Boostrap](https://img.shields.io/badge/-boostrap-0D1117?style=for-the-badge&logo=bootstrap&labelColor=0D1117)&nbsp;
-![Figma](https://img.shields.io/badge/-figma-0D1117?style=for-the-badge&logo=figma&labelColor=0D1117)&nbsp;
-
-### Studying in this moment:
-![Node.JS](https://img.shields.io/badge/-Node.JS-0D1117?style=for-the-badge&logo=node.js&labelColor=0D1117&textColor=0D1117)&nbsp;
-![React.js](https://img.shields.io/badge/-React.js-0D1117?style=for-the-badge&logo=react&labelColor=0D1117)&nbsp;
-
 <div align="center">
-<br><p align="centre"><b>Visitors Count</b></p>  
-<p align="center"><img align="center" src="https://profile-counter.glitch.me/{R4elDev}/count.svg" /></p> 
-<br></div>
 
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=9400D3&height=120&section=footer"/>
+# Israel Junior
+
+**Inteligência Artificial · Análise de Dados · Desenvolvimento Back-end**
+
+Python · RAG · LangChain · LangGraph · Power BI · ETL
+
+[LinkedIn](https://www.linkedin.com/in/israel-junior7235/) · [Projetos](https://github.com/R4elDev?tab=repositories)
+
+</div>
+
+---
+
+## Sobre mim
+
+Sou técnico em **Desenvolvimento de Sistemas pelo SENAI Jandira**, com experiência em IA aplicada à logística e atuação atual em análise de dados. Meu foco é construir aplicações que conectem dados, modelos de linguagem e desenvolvimento de software para resolver problemas reais.
+
+- **Spare Partners — MRO Solutions:** atuo como Jovem Aprendiz com foco em análise de dados, utilizando **Power BI**, processos de **ETL** e **Claude** como ferramenta de apoio.
+- **NDEVS Solutions:** atuei como Estagiário de Desenvolvimento de Sistemas e Engenheiro de IA Júnior. Participei do time de criação de uma IA para logística com conceitos de **RAG** e **banco vetorial**, além de ter uma introdução à criação de agentes com **LangChain e LangGraph**.
+- **Inglês avançado** e interesse em oportunidades de nível júnior em IA e desenvolvimento de software.
+
+## Projetos em destaque
+
+### [Capivarinha — RAG com documentos PDF](https://github.com/R4elDev/RAGPDF)
+
+Assistente de perguntas e respostas sobre roteiros de viagem em São Paulo, com recuperação de contexto a partir de documentos PDF.
+
+- Processamento de documentos e divisão de texto em chunks.
+- Geração de embeddings e armazenamento em banco vetorial.
+- Busca de trechos relevantes para contextualizar as respostas do modelo.
+
+**Tecnologias:** Python, Flask, LangChain, ChromaDB e Gemini.
+
+### InfoHub — projeto de conclusão de curso em equipe
+
+Plataforma de descoberta de promoções com recursos de IA. O projeto reúne uma interface web e uma API para conectar usuários às informações de produtos e estabelecimentos.
+
+**Stack do projeto:** React, TypeScript, Node.js, Express, Prisma e MySQL.
+
+[Interface web](https://github.com/R4elDev/FRONT-INFOHUB) · [API e documentação](https://github.com/R4elDev/INFOHUB---BACKEND)
+
+## Tecnologias e conhecimentos
+
+| Área | Tecnologias e conceitos |
+| --- | --- |
+| IA aplicada | Python, RAG, embeddings, busca vetorial, LangChain, ChromaDB e Gemini |
+| Agentes de IA | Conhecimentos iniciais com LangChain e LangGraph |
+| Análise de dados | Power BI e ETL |
+| Desenvolvimento web | JavaScript, HTML, CSS e back-end |
+| Ferramentas | Git, GitHub e Claude como apoio ao trabalho |
+
+## Vamos conversar
+
+Estou aberto a conversar sobre oportunidades de nível júnior e projetos em **Inteligência Artificial e desenvolvimento de software**.
+
+**[Entre em contato pelo LinkedIn](https://www.linkedin.com/in/israel-junior7235/)**
